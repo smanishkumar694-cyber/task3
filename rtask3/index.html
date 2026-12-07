@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8fc">
+    <meta name="description" content="Choose a Northstar plan that helps your team do its best work.">
+    <title>Simple, thoughtful pricing — Northstar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="Northstar home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>northstar</span>
+        </a>
+        <a class="header-link" href="mailto:hello@northstar.example">Talk to sales <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <section class="pricing-section" aria-labelledby="page-title">
+        <div class="eyebrow"><span aria-hidden="true"></span> PRICING THAT GROWS WITH YOU</div>
+        <h1 id="page-title">Big ideas deserve<br> <span>room to grow.</span></h1>
+        <p class="intro">Simple plans for focused teams. Get everything you need to do your best work, without the guesswork.</p>
+
+        <div class="billing-control">
+          <span id="monthly-label" class="billing-option is-selected">Monthly</span>
+          <button class="billing-toggle" type="button" aria-label="Switch to yearly billing" aria-pressed="false" aria-describedby="yearly-savings">
+            <span class="toggle-knob"></span>
+          </button>
+          <span id="yearly-label" class="billing-option">Yearly</span>
+          <span id="yearly-savings" class="savings-pill">Save up to 21%</span>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card" data-plan="starter">
+            <div class="plan-icon starter-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6 6 18"/></svg>
+            </div>
+            <p class="plan-kicker">A good place to start</p>
+            <h2>Starter</h2>
+            <p class="plan-description">For curious minds and small beginnings.</p>
+            <div class="price-row">
+              <span class="currency">$</span><span class="price" data-monthly="0" data-yearly="0">0</span><span class="price-period">/ month</span>
+            </div>
+            <p class="billing-note">Free forever</p>
+            <a class="plan-cta secondary-cta" href="mailto:hello@northstar.example?subject=Northstar%20Starter">Get started <span aria-hidden="true">→</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">The essentials, included</p>
+            <ul class="feature-list">
+              <li><span aria-hidden="true">✓</span> Up to 3 projects</li>
+              <li><span aria-hidden="true">✓</span> Unlimited tasks</li>
+              <li><span aria-hidden="true">✓</span> Basic insights</li>
+              <li><span aria-hidden="true">✓</span> Community support</li>
+            </ul>
+          </article>
+
+          <article class="plan-card popular-card" data-plan="pro">
+            <div class="ribbon popular-ribbon">MOST POPULAR</div>
+            <div class="plan-icon pro-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.4l6.3-.9L12 2.8Z"/></svg>
+            </div>
+            <p class="plan-kicker">Make your momentum count</p>
+            <h2>Pro</h2>
+            <p class="plan-description">For makers ready to make more happen.</p>
+            <div class="price-row">
+              <span class="currency">$</span><span class="price" data-monthly="19" data-yearly="15">19</span><span class="price-period">/ month</span>
+            </div>
+            <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed $180 yearly">Billed monthly</p>
+            <a class="plan-cta primary-cta" href="mailto:hello@northstar.example?subject=Northstar%20Pro">Start your free trial <span aria-hidden="true">→</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">Everything in Starter, plus</p>
+            <ul class="feature-list">
+              <li><span aria-hidden="true">✓</span> Unlimited projects</li>
+              <li><span aria-hidden="true">✓</span> Advanced insights</li>
+              <li><span aria-hidden="true">✓</span> Automations that save time</li>
+              <li><span aria-hidden="true">✓</span> Priority support</li>
+            </ul>
+          </article>
+
+          <article class="plan-card value-card" data-plan="team">
+            <div class="ribbon value-ribbon">BEST VALUE</div>
+            <div class="plan-icon team-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 20v-1.7a3.3 3.3 0 0 0-3.3-3.3H6.3A3.3 3.3 0 0 0 3 18.3V20m6.5-9a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm5.5-6.7a3.5 3.5 0 0 1 0 6.7m2 3h1.7a3.3 3.3 0 0 1 3.3 3.3V20"/></svg>
+            </div>
+            <p class="plan-kicker">Better, together</p>
+            <h2>Team</h2>
+            <p class="plan-description">For teams building something brilliant.</p>
+            <div class="price-row">
+              <span class="currency">$</span><span class="price" data-monthly="49" data-yearly="39">49</span><span class="price-period">/ month</span>
+            </div>
+            <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed $468 yearly">Billed monthly</p>
+            <a class="plan-cta secondary-cta" href="mailto:hello@northstar.example?subject=Northstar%20Team">Choose Team <span aria-hidden="true">→</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">Everything in Pro, plus</p>
+            <ul class="feature-list">
+              <li><span aria-hidden="true">✓</span> 10 seats included</li>
+              <li><span aria-hidden="true">✓</span> Shared team workspaces</li>
+              <li><span aria-hidden="true">✓</span> Roles and permissions</li>
+              <li><span aria-hidden="true">✓</span> A real human, anytime</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="reassurance"><span aria-hidden="true">✦</span> No credit card required to start. Change or cancel anytime.</p>
+      </section>
+
+      <footer class="site-footer">
+        <span>© 2025 Northstar Studio</span>
+        <span>Thoughtful tools for people going places.</span>
+      </footer>
+    </main>
+  </body>
+</html>
